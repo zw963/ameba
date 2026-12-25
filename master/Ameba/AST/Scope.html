@@ -159,6 +159,16 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeMatcher" data-name="ameba::ast::macrocodematcher">
+      <a href="../../Ameba/AST/MacroCodeMatcher.html">MacroCodeMatcher</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/MacroReferenceFinder" data-name="ameba::ast::macroreferencefinder">
       <a href="../../Ameba/AST/MacroReferenceFinder.html">MacroReferenceFinder</a>
       
@@ -363,6 +373,11 @@
       <a href="../../Ameba/Issue.html">Issue</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Issue/Outcome" data-name="ameba::issue::outcome">
+      <a href="../../Ameba/Issue/Outcome.html">Outcome</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Issue/Status" data-name="ameba::issue::status">
       <a href="../../Ameba/Issue/Status.html">Status</a>
@@ -581,6 +596,11 @@
   
   <li class=" " data-id="ameba/Ameba/Rule/Lint/HashDuplicatedKey" data-name="ameba::rule::lint::hashduplicatedkey">
       <a href="../../Ameba/Rule/Lint/HashDuplicatedKey.html">HashDuplicatedKey</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Rule/Lint/InvalidParameterName" data-name="ameba::rule::lint::invalidparametername">
+      <a href="../../Ameba/Rule/Lint/InvalidParameterName.html">InvalidParameterName</a>
       
     </li>
   
@@ -994,6 +1014,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/Rule/Style/MethodCallAfterMultilineBlock" data-name="ameba::rule::style::methodcallaftermultilineblock">
+      <a href="../../Ameba/Rule/Style/MethodCallAfterMultilineBlock.html">MethodCallAfterMultilineBlock</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/Rule/Style/MultilineCurlyBlock" data-name="ameba::rule::style::multilinecurlyblock">
       <a href="../../Ameba/Rule/Style/MultilineCurlyBlock.html">MultilineCurlyBlock</a>
       
@@ -1104,18 +1129,8 @@
       
     </li>
   
-  <li class="parent " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
+  <li class=" " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
       <a href="../../Ameba/Runner.html">Runner</a>
-      
-        <ul>
-  
-  <li class=" " data-id="ameba/Ameba/Runner/InfiniteCorrectionLoopError" data-name="ameba::runner::infinitecorrectionlooperror">
-      <a href="../../Ameba/Runner/InfiniteCorrectionLoopError.html">InfiniteCorrectionLoopError</a>
-      
-    </li>
-  
-</ul>
-
       
     </li>
   
@@ -1133,6 +1148,11 @@
       <a href="../../Ameba/Source.html">Source</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Source/Correction" data-name="ameba::source::correction">
+      <a href="../../Ameba/Source/Correction.html">Correction</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Source/Corrector" data-name="ameba::source::corrector">
       <a href="../../Ameba/Source/Corrector.html">Corrector</a>
@@ -1271,7 +1291,7 @@ This is where the local variables belong to.</p>
   </h2>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L6" target="_blank">
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L6" target="_blank">
         ameba/ast/scope.cr
       </a>
     
@@ -1668,14 +1688,39 @@ This is where the local variables belong to.</p>
     assigned_var</a>, 
     
   
+    <a href="../../Ameba/AST/Util.html#balanced_parentheses%3F%28node%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>balanced_parentheses?(node, code_lines) : Bool</span>
+    balanced_parentheses?</a>, 
+    
+  
     <a href="../../Ameba/AST/Util.html#block_args_at%28node%3ACrystal%3A%3ABlock%2Cindex%3AInt%29%3AArray%28Crystal%3A%3AVar%29-instance-method" class="tooltip">
       <span>block_args_at(node : Crystal::Block, index : Int) : Array(Crystal::Var)</span>
     block_args_at</a>, 
     
   
-    <a href="../../Ameba/AST/Util.html#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29-instance-method" class="tooltip">
-      <span>control_exp_code(node : Crystal::ControlExpression, code_lines)</span>
+    <a href="../../Ameba/AST/Util.html#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="tooltip">
+      <span>control_exp_code(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</span>
     control_exp_code</a>, 
+    
+  
+    <a href="../../Ameba/AST/Util.html#control_exp_end_location%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ACrystal%3A%3ALocation%7CNil-instance-method" class="tooltip">
+      <span>control_exp_end_location(node : Crystal::ControlExpression, code_lines) : Crystal::Location | Nil</span>
+    control_exp_end_location</a>, 
+    
+  
+    <a href="../../Ameba/AST/Util.html#control_exp_parenthesized%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>control_exp_parenthesized?(node : Crystal::ControlExpression, code_lines) : Bool</span>
+    control_exp_parenthesized?</a>, 
+    
+  
+    <a href="../../Ameba/AST/Util.html#control_exp_replaceable%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>control_exp_replaceable?(node : Crystal::ControlExpression, code_lines) : Bool</span>
+    control_exp_replaceable?</a>, 
+    
+  
+    <a href="../../Ameba/AST/Util.html#control_exp_replacement%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="tooltip">
+      <span>control_exp_replacement(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</span>
+    control_exp_replacement</a>, 
     
   
     <a href="../../Ameba/AST/Util.html#dynamic_literal%3F%28node%29%3ABool-instance-method" class="tooltip">
@@ -1910,7 +1955,7 @@ This is where the local variables belong to.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L49" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L49" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1972,7 +2017,7 @@ scope.add_argument(arg_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L132" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L132" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1995,7 +2040,7 @@ scope.add_ivariable(ivar_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L145" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L147" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2020,7 +2065,7 @@ scope.add_out_variable(out_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L113" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L113" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2045,7 +2090,7 @@ scope.add_rescue_variable(rescue_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L99" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L99" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2068,7 +2113,7 @@ scope.add_type_dec_variable(node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L157" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L159" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2091,7 +2136,7 @@ scope.add_variable(var_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L85" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L85" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2112,7 +2157,7 @@ scope.add_variable(var_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L336" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L338" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2133,7 +2178,7 @@ scope.add_variable(var_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L22" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L22" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2156,7 +2201,7 @@ scope.assign_variable(var_name, assign_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L180" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L182" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2177,7 +2222,7 @@ scope.assign_variable(var_name, assign_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L242" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L244" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2198,7 +2243,7 @@ scope.assign_variable(var_name, assign_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L248" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L250" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2220,7 +2265,7 @@ scope.assign_variable(var_name, assign_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L217" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L219" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2241,7 +2286,7 @@ scope.assign_variable(var_name, assign_node)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L296" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L298" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2265,7 +2310,7 @@ introduced.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L191" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L193" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2286,7 +2331,7 @@ introduced.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L296" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L298" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2308,7 +2353,7 @@ the enclosing method or type definition.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L325" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L327" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2324,7 +2369,7 @@ the enclosing method or type definition.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2340,7 +2385,7 @@ the enclosing method or type definition.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2361,7 +2406,7 @@ the enclosing method or type definition.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L296" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L298" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2383,7 +2428,7 @@ the same Crystal node as <code>@node</code>.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L342" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L344" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2406,7 +2451,7 @@ scope.find_variable(<span class="s">&quot;foo&quot;</span>)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L169" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L171" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2427,7 +2472,7 @@ scope.find_variable(<span class="s">&quot;foo&quot;</span>)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L296" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L298" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2471,7 +2516,7 @@ scope.find_variable(<span class="s">&quot;foo&quot;</span>)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L234" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L236" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2495,7 +2540,7 @@ value (i.e. <code>@foo = bar</code> within a type definition).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L315" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L317" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2516,7 +2561,7 @@ value (i.e. <code>@foo = bar</code> within a type definition).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L34" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L34" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2537,7 +2582,7 @@ value (i.e. <code>@foo = bar</code> within a type definition).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L25" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L25" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2558,7 +2603,7 @@ value (i.e. <code>@foo = bar</code> within a type definition).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L296" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L298" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2574,7 +2619,7 @@ value (i.e. <code>@foo = bar</code> within a type definition).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2590,7 +2635,7 @@ value (i.e. <code>@foo = bar</code> within a type definition).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2611,7 +2656,7 @@ value (i.e. <code>@foo = bar</code> within a type definition).</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L296" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L298" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2633,7 +2678,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L276" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L278" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2654,7 +2699,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L37" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L37" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2675,7 +2720,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L31" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L31" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2696,7 +2741,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L19" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L19" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2718,7 +2763,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L267" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L269" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2742,7 +2787,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L229" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L231" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2758,7 +2803,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2774,7 +2819,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L39" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2795,7 +2840,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L307" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L309" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2816,7 +2861,7 @@ the given <em>scope</em>, <code>false</code> otherwise.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L28" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L28" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2838,7 +2883,7 @@ type definition, for example a class.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L255" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L257" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2859,7 +2904,7 @@ type definition, for example a class.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L16" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L16" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2880,7 +2925,7 @@ type definition, for example a class.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L292" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L294" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2901,7 +2946,7 @@ type definition, for example a class.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L13" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L13" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2922,7 +2967,7 @@ type definition, for example a class.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L10" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L10" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2944,7 +2989,7 @@ type definition, for example a class.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/scope.cr#L287" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/scope.cr#L289" target="_blank">View source</a>]
         
       </div>
     </div>

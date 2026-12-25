@@ -16,7 +16,7 @@
 <script type="text/javascript" src="../../js/doc.js"></script>
 
   <meta name="repository-name" content="ameba">
-  <title>Ameba::Runner::InfiniteCorrectionLoopError - ameba master</title>
+  <title>Ameba::AST::MacroCodeScanner - ameba master</title>
   <script type="text/javascript">
     CrystalDocs.base_path = "../../";
   </script>
@@ -64,7 +64,7 @@
       
         <ul>
   
-  <li class="parent " data-id="ameba/Ameba/AST" data-name="ameba::ast">
+  <li class="parent open current" data-id="ameba/Ameba/AST" data-name="ameba::ast">
       <a href="../../Ameba/AST.html">AST</a>
       
         <ul>
@@ -156,6 +156,16 @@
   
   <li class=" " data-id="ameba/Ameba/AST/LoopBreakVisitor" data-name="ameba::ast::loopbreakvisitor">
       <a href="../../Ameba/AST/LoopBreakVisitor.html">LoopBreakVisitor</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeMatcher" data-name="ameba::ast::macrocodematcher">
+      <a href="../../Ameba/AST/MacroCodeMatcher.html">MacroCodeMatcher</a>
+      
+    </li>
+  
+  <li class=" current" data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
       
     </li>
   
@@ -363,6 +373,11 @@
       <a href="../../Ameba/Issue.html">Issue</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Issue/Outcome" data-name="ameba::issue::outcome">
+      <a href="../../Ameba/Issue/Outcome.html">Outcome</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Issue/Status" data-name="ameba::issue::status">
       <a href="../../Ameba/Issue/Status.html">Status</a>
@@ -581,6 +596,11 @@
   
   <li class=" " data-id="ameba/Ameba/Rule/Lint/HashDuplicatedKey" data-name="ameba::rule::lint::hashduplicatedkey">
       <a href="../../Ameba/Rule/Lint/HashDuplicatedKey.html">HashDuplicatedKey</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Rule/Lint/InvalidParameterName" data-name="ameba::rule::lint::invalidparametername">
+      <a href="../../Ameba/Rule/Lint/InvalidParameterName.html">InvalidParameterName</a>
       
     </li>
   
@@ -994,6 +1014,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/Rule/Style/MethodCallAfterMultilineBlock" data-name="ameba::rule::style::methodcallaftermultilineblock">
+      <a href="../../Ameba/Rule/Style/MethodCallAfterMultilineBlock.html">MethodCallAfterMultilineBlock</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/Rule/Style/MultilineCurlyBlock" data-name="ameba::rule::style::multilinecurlyblock">
       <a href="../../Ameba/Rule/Style/MultilineCurlyBlock.html">MultilineCurlyBlock</a>
       
@@ -1104,18 +1129,8 @@
       
     </li>
   
-  <li class="parent open current" data-id="ameba/Ameba/Runner" data-name="ameba::runner">
+  <li class=" " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
       <a href="../../Ameba/Runner.html">Runner</a>
-      
-        <ul>
-  
-  <li class=" current" data-id="ameba/Ameba/Runner/InfiniteCorrectionLoopError" data-name="ameba::runner::infinitecorrectionlooperror">
-      <a href="../../Ameba/Runner/InfiniteCorrectionLoopError.html">InfiniteCorrectionLoopError</a>
-      
-    </li>
-  
-</ul>
-
       
     </li>
   
@@ -1133,6 +1148,11 @@
       <a href="../../Ameba/Source.html">Source</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Source/Correction" data-name="ameba::source::correction">
+      <a href="../../Ameba/Source/Correction.html">Correction</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Source/Corrector" data-name="ameba::source::corrector">
       <a href="../../Ameba/Source/Corrector.html">Corrector</a>
@@ -1210,12 +1230,12 @@
 
   <span class="kind">
     class
-  </span> Ameba::<wbr>Runner::<wbr>InfiniteCorrectionLoopError
+  </span> Ameba::<wbr>AST::<wbr>MacroCodeScanner
 
 </h1>
 
 
-  <ul class="superclass-hierarchy"><li class="superclass"><a href="../../Ameba/Runner/InfiniteCorrectionLoopError.html">Ameba::Runner::InfiniteCorrectionLoopError</a></li><li class="superclass">RuntimeError</li><li class="superclass">Exception</li><li class="superclass">Reference</li><li class="superclass">Object</li></ul>
+  <ul class="superclass-hierarchy"><li class="superclass"><a href="../../Ameba/AST/MacroCodeScanner.html">Ameba::AST::MacroCodeScanner</a></li><li class="superclass">Reference</li><li class="superclass">Object</li></ul>
 
 
 
@@ -1229,8 +1249,14 @@
     Overview
   </h2>
 
-  <p>An error indicating that the inspection loop got stuck correcting
-issues back and forth.</p>
+  <p>Scans the raw text of a macro body (its <code>MacroLiteral</code> nodes),
+telling the code apart from the comments and the literals.</p>
+<p>Macro bodies are kept as a raw <code>MacroLiteral</code> text, split at macro
+expressions and control nodes, so i.e. a comment or a string literal
+can span multiple nodes - hence the scanner keeps its state between
+the subsequent <code><a href="../../Ameba/AST/MacroCodeScanner.html#scan%28literal%3AString%29%3AString-instance-method">#scan</a></code> calls, which must follow the order of the nodes.</p>
+<pre><code class="language-crystal">scanner <span class="o">=</span> <span class="t">MacroCodeScanner</span>.new
+scanner.scan(<span class="s">%(foo &quot;bar&quot; # baz\n)</span>) <span class="c"># =&gt; &quot;foo            \n&quot;</span></code></pre>
 
 
 
@@ -1257,8 +1283,8 @@ issues back and forth.</p>
   </h2>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/runner.cr#L15" target="_blank">
-        ameba/runner.cr
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/macro_code_scanner.cr#L14" target="_blank">
+        ameba/ast/macro_code_scanner.cr
       </a>
     
     <br/>
@@ -1269,29 +1295,73 @@ issues back and forth.</p>
 
 
   
+
+  
+
+  
+
+  
   <h2>
-    <a id="constructors" class="anchor" href="#constructors">
+    <a id="instance-method-summary" class="anchor" href="#instance-method-summary">
   <svg class="octicon-link" aria-hidden="true">
     <use href="#octicon-link"/>
   </svg>
 </a>
-    Constructors
+    Instance Method Summary
   </h2>
   <ul class="list-summary">
     
       <li class="entry-summary">
-        <a href="#new%28path%2Cissues_by_iteration%2Cloop_start%3D-1%29-class-method" class="signature"><strong>.new</strong>(path, issues_by_iteration, loop_start = <span class="n">-1</span>)</a>
+        <a href="#%3D%3D%28other%3Aself%29-instance-method" class="signature"><strong>#==</strong>(other : <span class="k">self</span>)</a>
+        
+          <div class="summary"><p>Scanners in the same lexical state are equal</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#after_value%21%3ANil-instance-method" class="signature"><strong>#after_value!</strong> : Nil</a>
+        
+          <div class="summary"><p>Marks the end of a value placed in between the scanned macro literals, i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#ambiguous%3F%3ABool-instance-method" class="signature"><strong>#ambiguous?</strong> : Bool</a>
+        
+          <div class="summary"><p>Returns <code>true</code> if the last scanned macro literal has any <code>/</code> read as the division operator, which might start a regex literal as well, i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#clone%3Aself-instance-method" class="signature"><strong>#clone</strong> : <span class="k">self</span></a>
+        
+          <div class="summary"><p>Returns a deep copy of the scanner, i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#flipped%3Aself-instance-method" class="signature"><strong>#flipped</strong> : <span class="k">self</span></a>
+        
+          <div class="summary"><p>Returns a copy of the scanner, which reads the ambiguous <code>/</code> (see <code><a href="../../Ameba/AST/MacroCodeScanner.html#ambiguous%3F%3ABool-instance-method">#ambiguous?</a></code>) of the next scanned macro literal as regex literals, i.e.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#hash%28hasher%29-instance-method" class="signature"><strong>#hash</strong>(hasher)</a>
+        
+          <div class="summary"><p>Scanners in the same lexical state are equal</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#scan%28literal%3AString%29%3AString-instance-method" class="signature"><strong>#scan</strong>(literal : String) : String</a>
+        
+          <div class="summary"><p>Returns the macro <em>literal</em> with all of the comments, string, char, command, symbol, percent, regex and heredoc literals blanked out, while keeping the code within their interpolations.</p></div>
         
       </li>
     
   </ul>
 
-
-  
-
-  
-
-  
 
 
   <div class="methods-inherited">
@@ -1322,80 +1392,181 @@ issues back and forth.</p>
 
 
     
-      
-
-
-      
-
-
-      
-
-
-      
-
-
-    
-      
-
-
-      
-
-
-      
-
-
-      
-
-
-    
-      
-
-
-      
-
-
-      
-
-
-      
-
-
-    
   </div>
 
   
+
+  
+
+  
+
+  
   <h2>
-    <a id="constructor-detail" class="anchor" href="#constructor-detail">
+    <a id="instance-method-detail" class="anchor" href="#instance-method-detail">
   <svg class="octicon-link" aria-hidden="true">
     <use href="#octicon-link"/>
   </svg>
 </a>
-    Constructor Detail
+    Instance Method Detail
   </h2>
   
-    <div class="entry-detail" id="new(path,issues_by_iteration,loop_start=-1)-class-method">
+    <div class="entry-detail" id="==(other:self)-instance-method">
       <div class="signature">
         
-        def self.<strong>new</strong>(path, issues_by_iteration, loop_start = <span class="n">-1</span>)
+        def <strong>==</strong>(other : <span class="k">self</span>)
 
-        <a class="method-permalink" href="#new%28path%2Cissues_by_iteration%2Cloop_start%3D-1%29-class-method">#</a>
+        <a class="method-permalink" href="#%3D%3D%28other%3Aself%29-instance-method">#</a>
       </div>
+      
+        <div class="doc">
+          
+          <p>Scanners in the same lexical state are equal</p>
+        </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/runner.cr#L16" target="_blank">View source</a>]
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="after_value!:Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>after_value!</strong> : Nil
+
+        <a class="method-permalink" href="#after_value%21%3ANil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Marks the end of a value placed in between the scanned macro literals,
+i.e. the output of a <code>{{ ... }}</code> macro expression, so that the following
+<code>/</code> or <code>%</code> are treated as operators, not literal delimiters.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/macro_code_scanner.cr#L143" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="ambiguous?:Bool-instance-method">
+      <div class="signature">
+        
+        def <strong>ambiguous?</strong> : Bool
+
+        <a class="method-permalink" href="#ambiguous%3F%3ABool-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns <code>true</code> if the last scanned macro literal has any <code>/</code> read
+as the division operator, which might start a regex literal as well,
+i.e. <code>a /b / c</code> (<code>a</code> being a local variable) vs <code>foo /a / if b</code>,
+<code>a /b{{ c }}</code> vs <code>foo /a{{ b }}/</code>, or <code>a.b /{{ c }}</code> vs <code>a.b /{{ c }}/</code>.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/macro_code_scanner.cr#L112" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="clone:self-instance-method">
+      <div class="signature">
+        
+        def <strong>clone</strong> : <span class="k">self</span>
+
+        <a class="method-permalink" href="#clone%3Aself-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns a deep copy of the scanner, i.e. to scan alternative
+macro branches starting from the same lexical state.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/macro_code_scanner.cr#L120" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="flipped:self-instance-method">
+      <div class="signature">
+        
+        def <strong>flipped</strong> : <span class="k">self</span>
+
+        <a class="method-permalink" href="#flipped%3Aself-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns a copy of the scanner, which reads the ambiguous <code>/</code>
+(see <code><a href="../../Ameba/AST/MacroCodeScanner.html#ambiguous%3F%3ABool-instance-method">#ambiguous?</a></code>) of the next scanned macro literal as regex
+literals, i.e. to follow both of their readings.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/macro_code_scanner.cr#L132" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="hash(hasher)-instance-method">
+      <div class="signature">
+        
+        def <strong>hash</strong>(hasher)
+
+        <a class="method-permalink" href="#hash%28hasher%29-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Scanners in the same lexical state are equal</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="scan(literal:String):String-instance-method">
+      <div class="signature">
+        
+        def <strong>scan</strong>(literal : String) : String
+
+        <a class="method-permalink" href="#scan%28literal%3AString%29%3AString-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the macro <em>literal</em> with all of the comments, string, char,
+command, symbol, percent, regex and heredoc literals blanked out,
+while keeping the code within their interpolations.</p>
+<p>The returned string has the same number of characters and lines
+as <em>literal</em>, as the blanked out characters (but newlines) are
+replaced with spaces.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/macro_code_scanner.cr#L155" target="_blank">View source</a>]
         
       </div>
     </div>
   
 
-
-  
-
-  
-
-  
 
 
 </div>

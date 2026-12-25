@@ -159,6 +159,16 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeMatcher" data-name="ameba::ast::macrocodematcher">
+      <a href="../../../Ameba/AST/MacroCodeMatcher.html">MacroCodeMatcher</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/MacroReferenceFinder" data-name="ameba::ast::macroreferencefinder">
       <a href="../../../Ameba/AST/MacroReferenceFinder.html">MacroReferenceFinder</a>
       
@@ -363,6 +373,11 @@
       <a href="../../../Ameba/Issue.html">Issue</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Issue/Outcome" data-name="ameba::issue::outcome">
+      <a href="../../../Ameba/Issue/Outcome.html">Outcome</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Issue/Status" data-name="ameba::issue::status">
       <a href="../../../Ameba/Issue/Status.html">Status</a>
@@ -581,6 +596,11 @@
   
   <li class=" " data-id="ameba/Ameba/Rule/Lint/HashDuplicatedKey" data-name="ameba::rule::lint::hashduplicatedkey">
       <a href="../../../Ameba/Rule/Lint/HashDuplicatedKey.html">HashDuplicatedKey</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Rule/Lint/InvalidParameterName" data-name="ameba::rule::lint::invalidparametername">
+      <a href="../../../Ameba/Rule/Lint/InvalidParameterName.html">InvalidParameterName</a>
       
     </li>
   
@@ -994,6 +1014,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/Rule/Style/MethodCallAfterMultilineBlock" data-name="ameba::rule::style::methodcallaftermultilineblock">
+      <a href="../../../Ameba/Rule/Style/MethodCallAfterMultilineBlock.html">MethodCallAfterMultilineBlock</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/Rule/Style/MultilineCurlyBlock" data-name="ameba::rule::style::multilinecurlyblock">
       <a href="../../../Ameba/Rule/Style/MultilineCurlyBlock.html">MultilineCurlyBlock</a>
       
@@ -1104,18 +1129,8 @@
       
     </li>
   
-  <li class="parent " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
+  <li class=" " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
       <a href="../../../Ameba/Runner.html">Runner</a>
-      
-        <ul>
-  
-  <li class=" " data-id="ameba/Ameba/Runner/InfiniteCorrectionLoopError" data-name="ameba::runner::infinitecorrectionlooperror">
-      <a href="../../../Ameba/Runner/InfiniteCorrectionLoopError.html">InfiniteCorrectionLoopError</a>
-      
-    </li>
-  
-</ul>
-
       
     </li>
   
@@ -1133,6 +1148,11 @@
       <a href="../../../Ameba/Source.html">Source</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Source/Correction" data-name="ameba::source::correction">
+      <a href="../../../Ameba/Source/Correction.html">Correction</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Source/Corrector" data-name="ameba::source::corrector">
       <a href="../../../Ameba/Source/Corrector.html">Corrector</a>
@@ -1254,6 +1274,8 @@
   </h2>
   <ul class="other-types-list">
     
+      <li class="other-type"><a href="../../../Ameba/AST/Util.html">Ameba::AST::Util</a></li>
+    
       <li class="other-type">YAML::Serializable</li>
     
   </ul>
@@ -1277,15 +1299,15 @@
   </h2>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/style/hash_literal_syntax.cr#L22" target="_blank">
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/style/hash_literal_syntax.cr#L22" target="_blank">
         ameba/rule/style/hash_literal_syntax.cr:22
       </a>
     
     <br/>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/style/hash_literal_syntax.cr#L23" target="_blank">
-        ameba/rule/style/hash_literal_syntax.cr:23
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/style/hash_literal_syntax.cr#L25" target="_blank">
+        ameba/rule/style/hash_literal_syntax.cr:25
       </a>
     
     <br/>
@@ -1485,6 +1507,238 @@
 
 
   <div class="methods-inherited">
+    
+      
+
+  <h3>Instance methods inherited from module <code><a href="../../../Ameba/AST/Util.html">Ameba::AST::Util</a></code></h3>
+  
+  
+    <a href="../../../Ameba/AST/Util.html#abort%3F%28node%29-instance-method" class="tooltip">
+      <span>abort?(node)</span>
+    abort?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#all_block_args%28node%3ACrystal%3A%3ABlock%29%3AArray%28Crystal%3A%3AVar%29-instance-method" class="tooltip">
+      <span>all_block_args(node : Crystal::Block) : Array(Crystal::Var)</span>
+    all_block_args</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#assigned_var%28target%3ACrystal%3A%3AASTNode%29%3ACrystal%3A%3AVar%7CNil-instance-method" class="tooltip">
+      <span>assigned_var(target : Crystal::ASTNode) : Crystal::Var | Nil</span>
+    assigned_var</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#balanced_parentheses%3F%28node%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>balanced_parentheses?(node, code_lines) : Bool</span>
+    balanced_parentheses?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#block_args_at%28node%3ACrystal%3A%3ABlock%2Cindex%3AInt%29%3AArray%28Crystal%3A%3AVar%29-instance-method" class="tooltip">
+      <span>block_args_at(node : Crystal::Block, index : Int) : Array(Crystal::Var)</span>
+    block_args_at</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="tooltip">
+      <span>control_exp_code(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</span>
+    control_exp_code</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#control_exp_end_location%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ACrystal%3A%3ALocation%7CNil-instance-method" class="tooltip">
+      <span>control_exp_end_location(node : Crystal::ControlExpression, code_lines) : Crystal::Location | Nil</span>
+    control_exp_end_location</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#control_exp_parenthesized%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>control_exp_parenthesized?(node : Crystal::ControlExpression, code_lines) : Bool</span>
+    control_exp_parenthesized?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#control_exp_replaceable%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>control_exp_replaceable?(node : Crystal::ControlExpression, code_lines) : Bool</span>
+    control_exp_replaceable?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#control_exp_replacement%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="tooltip">
+      <span>control_exp_replacement(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</span>
+    control_exp_replacement</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#dynamic_literal%3F%28node%29%3ABool-instance-method" class="tooltip">
+      <span>dynamic_literal?(node) : Bool</span>
+    dynamic_literal?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#each_inline_directive%28source%2C%26block%3ACrystal%3A%3AToken%2CString%2CArray%28String%29-%3E_%29-instance-method" class="tooltip">
+      <span>each_inline_directive(source, &block : Crystal::Token, String, Array(String) -> _)</span>
+    each_inline_directive</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#endless_loop%3F%28node%29%3ABool-instance-method" class="tooltip">
+      <span>endless_loop?(node) : Bool</span>
+    endless_loop?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#endless_loop_condition%3F%28node%29%3ABool-instance-method" class="tooltip">
+      <span>endless_loop_condition?(node) : Bool</span>
+    endless_loop_condition?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#exhaustive_branches%3F%28node%3ACrystal%3A%3ACase%7CCrystal%3A%3ASelect%29%3ABool-instance-method" class="tooltip">
+      <span>exhaustive_branches?(node : Crystal::Case | Crystal::Select) : Bool</span>
+    exhaustive_branches?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#exit%3F%28node%29-instance-method" class="tooltip">
+      <span>exit?(node)</span>
+    exit?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#flow_command%3F%28node%2Cin_loop%29-instance-method" class="tooltip">
+      <span>flow_command?(node, in_loop)</span>
+    flow_command?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#flow_expression%3F%28node%2Cin_loop%3Dfalse%2C%2A%2Cin_type_body%3Dfalse%29-instance-method" class="tooltip">
+      <span>flow_expression?(node, in_loop = <span class="n">false</span>, *, in_type_body = <span class="n">false</span>)</span>
+    flow_expression?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#has_arguments%3F%28node%29%3ABool-instance-method" class="tooltip">
+      <span>has_arguments?(node) : Bool</span>
+    has_arguments?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#has_block%3F%28node%29%3ABool-instance-method" class="tooltip">
+      <span>has_block?(node) : Bool</span>
+    has_block?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#has_short_block%3F%28node%2Ccode_lines%29-instance-method" class="tooltip">
+      <span>has_short_block?(node, code_lines)</span>
+    has_short_block?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#heredoc%3F%28node%3ACrystal%3A%3AASTNode%2Csource%3ASource%29-instance-method" class="tooltip">
+      <span>heredoc?(node : Crystal::ASTNode, source : Source)</span>
+    heredoc?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#literal%3F%28node%29%3ABool-instance-method" class="tooltip">
+      <span>literal?(node) : Bool</span>
+    literal?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#loop%3F%28node%29-instance-method" class="tooltip">
+      <span>loop?(node)</span>
+    loop?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#name_end_location%28node%29-instance-method" class="tooltip">
+      <span>name_end_location(node)</span>
+    name_end_location</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#name_location%28node%29-instance-method" class="tooltip">
+      <span>name_location(node)</span>
+    name_location</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#name_location_or%28token%3ACrystal%3A%3AToken%2Cname%2C%2A%2Cadjust_location_column_number%3Dnil%29-instance-method" class="tooltip">
+      <span>name_location_or(token : Crystal::Token, name, *, adjust_location_column_number = <span class="n">nil</span>)<br/>name_location_or(node : Crystal::ASTNode, *, adjust_location_column_number = <span class="n">nil</span>)</span>
+    name_location_or</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#name_size%28node%29-instance-method" class="tooltip">
+      <span>name_size(node)</span>
+    name_size</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#node_source%28node%2Ccode_lines%29-instance-method" class="tooltip">
+      <span>node_source(node, code_lines)</span>
+    node_source</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#nodoc%3F%28node%29-instance-method" class="tooltip">
+      <span>nodoc?(node)</span>
+    nodoc?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#operator_method%3F%28node%29-instance-method" class="tooltip">
+      <span>operator_method?(node)</span>
+    operator_method?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#operator_method_name%3F%28name%3AString%29-instance-method" class="tooltip">
+      <span>operator_method_name?(name : String)</span>
+    operator_method_name?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#path_name%28node%3ACrystal%3A%3APath%2C%2A%2Cinclude_global%3Dtrue%29%3AString-instance-method" class="tooltip">
+      <span>path_name(node : Crystal::Path, *, include_global = <span class="n">true</span>) : String</span>
+    path_name</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#path_named%3F%28node%2C%2Anames%3AString%29%3ABool-instance-method" class="tooltip">
+      <span>path_named?(node, *names : String) : Bool</span>
+    path_named?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#raise%3F%28node%29-instance-method" class="tooltip">
+      <span>raise?(node)</span>
+    raise?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#setter_method%3F%28node%29-instance-method" class="tooltip">
+      <span>setter_method?(node)</span>
+    setter_method?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#setter_method_name%3F%28name%3AString%29-instance-method" class="tooltip">
+      <span>setter_method_name?(name : String)</span>
+    setter_method_name?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#short_block%3F%28node%2Ccode_lines%29-instance-method" class="tooltip">
+      <span>short_block?(node, code_lines)</span>
+    short_block?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#single_block_arg%28node%3ACrystal%3A%3ABlock%29%3ACrystal%3A%3AVar%7CNil-instance-method" class="tooltip">
+      <span>single_block_arg(node : Crystal::Block) : Crystal::Var | Nil</span>
+    single_block_arg</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#source_between%28loc%2Cend_loc%2Ccode_lines%29%3AString%7CNil-instance-method" class="tooltip">
+      <span>source_between(loc, end_loc, code_lines) : String | Nil</span>
+    source_between</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#static_literal%3F%28node%29%3ABool-instance-method" class="tooltip">
+      <span>static_literal?(node) : Bool</span>
+    static_literal?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#suffix%3F%28node%29-instance-method" class="tooltip">
+      <span>suffix?(node)</span>
+    suffix?</a>, 
+    
+  
+    <a href="../../../Ameba/AST/Util.html#takes_arguments%3F%28node%29%3ABool-instance-method" class="tooltip">
+      <span>takes_arguments?(node) : Bool</span>
+    takes_arguments?</a>
+    
+  
+
+
+      
+
+
+      
+
+
+      
+
+
     
       
 
@@ -1695,7 +1949,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/style/hash_literal_syntax.cr#L22" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/style/hash_literal_syntax.cr#L22" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2005,7 +2259,7 @@ referred to by their full names, which fails for the private ones</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/style/hash_literal_syntax.cr#L23" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/style/hash_literal_syntax.cr#L25" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2041,7 +2295,7 @@ referred to by their full names, which fails for the private ones</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/style/hash_literal_syntax.cr#L35" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/style/hash_literal_syntax.cr#L37" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2057,7 +2311,7 @@ referred to by their full names, which fails for the private ones</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/style/hash_literal_syntax.cr#L31" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/style/hash_literal_syntax.cr#L33" target="_blank">View source</a>]
         
       </div>
     </div>

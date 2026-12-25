@@ -159,6 +159,16 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeMatcher" data-name="ameba::ast::macrocodematcher">
+      <a href="../../../Ameba/AST/MacroCodeMatcher.html">MacroCodeMatcher</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/MacroReferenceFinder" data-name="ameba::ast::macroreferencefinder">
       <a href="../../../Ameba/AST/MacroReferenceFinder.html">MacroReferenceFinder</a>
       
@@ -363,6 +373,11 @@
       <a href="../../../Ameba/Issue.html">Issue</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Issue/Outcome" data-name="ameba::issue::outcome">
+      <a href="../../../Ameba/Issue/Outcome.html">Outcome</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Issue/Status" data-name="ameba::issue::status">
       <a href="../../../Ameba/Issue/Status.html">Status</a>
@@ -581,6 +596,11 @@
   
   <li class=" " data-id="ameba/Ameba/Rule/Lint/HashDuplicatedKey" data-name="ameba::rule::lint::hashduplicatedkey">
       <a href="../../../Ameba/Rule/Lint/HashDuplicatedKey.html">HashDuplicatedKey</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Rule/Lint/InvalidParameterName" data-name="ameba::rule::lint::invalidparametername">
+      <a href="../../../Ameba/Rule/Lint/InvalidParameterName.html">InvalidParameterName</a>
       
     </li>
   
@@ -994,6 +1014,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/Rule/Style/MethodCallAfterMultilineBlock" data-name="ameba::rule::style::methodcallaftermultilineblock">
+      <a href="../../../Ameba/Rule/Style/MethodCallAfterMultilineBlock.html">MethodCallAfterMultilineBlock</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/Rule/Style/MultilineCurlyBlock" data-name="ameba::rule::style::multilinecurlyblock">
       <a href="../../../Ameba/Rule/Style/MultilineCurlyBlock.html">MultilineCurlyBlock</a>
       
@@ -1104,18 +1129,8 @@
       
     </li>
   
-  <li class="parent " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
+  <li class=" " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
       <a href="../../../Ameba/Runner.html">Runner</a>
-      
-        <ul>
-  
-  <li class=" " data-id="ameba/Ameba/Runner/InfiniteCorrectionLoopError" data-name="ameba::runner::infinitecorrectionlooperror">
-      <a href="../../../Ameba/Runner/InfiniteCorrectionLoopError.html">InfiniteCorrectionLoopError</a>
-      
-    </li>
-  
-</ul>
-
       
     </li>
   
@@ -1133,6 +1148,11 @@
       <a href="../../../Ameba/Source.html">Source</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Source/Correction" data-name="ameba::source::correction">
+      <a href="../../../Ameba/Source/Correction.html">Correction</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Source/Corrector" data-name="ameba::source::corrector">
       <a href="../../../Ameba/Source/Corrector.html">Corrector</a>
@@ -1229,8 +1249,9 @@
     Overview
   </h2>
 
-  <p>A rule that disallows <code>rand(0)</code> and <code>rand(1)</code> calls.
-Such calls always return <code>0</code>.</p>
+  <p>A rule that disallows <code>rand(1)</code> calls, along with calls with a zero
+or negative bound, like <code>rand(0)</code> or <code>rand(-1)</code>.
+<code>rand(1)</code> always returns <code>0</code>, while the latter raise an <code>ArgumentError</code>.</p>
 <p>For example:</p>
 <pre><code class="language-crystal">rand(<span class="n">1</span>)</code></pre>
 <p>Should be written as:</p>
@@ -1280,15 +1301,15 @@ rand(<span class="n">2</span>)</code></pre>
   </h2>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/lint/rand_zero.cr#L25" target="_blank">
-        ameba/rule/lint/rand_zero.cr:25
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/lint/rand_zero.cr#L26" target="_blank">
+        ameba/rule/lint/rand_zero.cr:26
       </a>
     
     <br/>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/lint/rand_zero.cr#L26" target="_blank">
-        ameba/rule/lint/rand_zero.cr:26
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/lint/rand_zero.cr#L27" target="_blank">
+        ameba/rule/lint/rand_zero.cr:27
       </a>
     
     <br/>
@@ -1310,6 +1331,11 @@ rand(<span class="n">2</span>)</code></pre>
     
       <dt class="entry-const" id="MSG">
         <strong>MSG</strong> = <code><span class="s">&quot;`%s` always returns `0`&quot;</span></code>
+      </dt>
+      
+    
+      <dt class="entry-const" id="MSG_INVALID_BOUND">
+        <strong>MSG_INVALID_BOUND</strong> = <code><span class="s">&quot;`%s` raises an `ArgumentError` due to an invalid bound&quot;</span></code>
       </dt>
       
     
@@ -1336,7 +1362,7 @@ rand(<span class="n">2</span>)</code></pre>
       <li class="entry-summary">
         <a href="#new%28config%3Dnil%29-class-method" class="signature"><strong>.new</strong>(config = <span class="n">nil</span>)</a>
         
-          <div class="summary"><p>A rule that disallows <code>rand(0)</code> and <code>rand(1)</code> calls.</p></div>
+          <div class="summary"><p>A rule that disallows <code>rand(1)</code> calls, along with calls with a zero or negative bound, like <code>rand(0)</code> or <code>rand(-1)</code>.</p></div>
         
       </li>
     
@@ -1680,8 +1706,9 @@ rand(<span class="n">2</span>)</code></pre>
       
         <div class="doc">
           
-          <p>A rule that disallows <code>rand(0)</code> and <code>rand(1)</code> calls.
-Such calls always return <code>0</code>.</p>
+          <p>A rule that disallows <code>rand(1)</code> calls, along with calls with a zero
+or negative bound, like <code>rand(0)</code> or <code>rand(-1)</code>.
+<code>rand(1)</code> always returns <code>0</code>, while the latter raise an <code>ArgumentError</code>.</p>
 <p>For example:</p>
 <pre><code class="language-crystal">rand(<span class="n">1</span>)</code></pre>
 <p>Should be written as:</p>
@@ -1696,7 +1723,7 @@ rand(<span class="n">2</span>)</code></pre>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/lint/rand_zero.cr#L25" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/lint/rand_zero.cr#L26" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2006,7 +2033,7 @@ referred to by their full names, which fails for the private ones</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/lint/rand_zero.cr#L26" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/lint/rand_zero.cr#L27" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -2042,7 +2069,7 @@ referred to by their full names, which fails for the private ones</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/rule/lint/rand_zero.cr#L33" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/rule/lint/rand_zero.cr#L35" target="_blank">View source</a>]
         
       </div>
     </div>

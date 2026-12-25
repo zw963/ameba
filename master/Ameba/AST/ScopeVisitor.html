@@ -159,6 +159,16 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeMatcher" data-name="ameba::ast::macrocodematcher">
+      <a href="../../Ameba/AST/MacroCodeMatcher.html">MacroCodeMatcher</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/MacroReferenceFinder" data-name="ameba::ast::macroreferencefinder">
       <a href="../../Ameba/AST/MacroReferenceFinder.html">MacroReferenceFinder</a>
       
@@ -363,6 +373,11 @@
       <a href="../../Ameba/Issue.html">Issue</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Issue/Outcome" data-name="ameba::issue::outcome">
+      <a href="../../Ameba/Issue/Outcome.html">Outcome</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Issue/Status" data-name="ameba::issue::status">
       <a href="../../Ameba/Issue/Status.html">Status</a>
@@ -581,6 +596,11 @@
   
   <li class=" " data-id="ameba/Ameba/Rule/Lint/HashDuplicatedKey" data-name="ameba::rule::lint::hashduplicatedkey">
       <a href="../../Ameba/Rule/Lint/HashDuplicatedKey.html">HashDuplicatedKey</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Rule/Lint/InvalidParameterName" data-name="ameba::rule::lint::invalidparametername">
+      <a href="../../Ameba/Rule/Lint/InvalidParameterName.html">InvalidParameterName</a>
       
     </li>
   
@@ -994,6 +1014,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/Rule/Style/MethodCallAfterMultilineBlock" data-name="ameba::rule::style::methodcallaftermultilineblock">
+      <a href="../../Ameba/Rule/Style/MethodCallAfterMultilineBlock.html">MethodCallAfterMultilineBlock</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/Rule/Style/MultilineCurlyBlock" data-name="ameba::rule::style::multilinecurlyblock">
       <a href="../../Ameba/Rule/Style/MultilineCurlyBlock.html">MultilineCurlyBlock</a>
       
@@ -1104,18 +1129,8 @@
       
     </li>
   
-  <li class="parent " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
+  <li class=" " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
       <a href="../../Ameba/Runner.html">Runner</a>
-      
-        <ul>
-  
-  <li class=" " data-id="ameba/Ameba/Runner/InfiniteCorrectionLoopError" data-name="ameba::runner::infinitecorrectionlooperror">
-      <a href="../../Ameba/Runner/InfiniteCorrectionLoopError.html">InfiniteCorrectionLoopError</a>
-      
-    </li>
-  
-</ul>
-
       
     </li>
   
@@ -1133,6 +1148,11 @@
       <a href="../../Ameba/Source.html">Source</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Source/Correction" data-name="ameba::source::correction">
+      <a href="../../Ameba/Source/Correction.html">Correction</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Source/Corrector" data-name="ameba::source::corrector">
       <a href="../../Ameba/Source/Corrector.html">Corrector</a>
@@ -1272,7 +1292,7 @@
   </h2>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/visitors/scope_visitor.cr#L5" target="_blank">
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/visitors/scope_visitor.cr#L5" target="_blank">
         ameba/ast/visitors/scope_visitor.cr
       </a>
     
@@ -1383,14 +1403,39 @@
     assigned_var</a>, 
     
   
+    <a href="../../Ameba/AST/Util.html#balanced_parentheses%3F%28node%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>balanced_parentheses?(node, code_lines) : Bool</span>
+    balanced_parentheses?</a>, 
+    
+  
     <a href="../../Ameba/AST/Util.html#block_args_at%28node%3ACrystal%3A%3ABlock%2Cindex%3AInt%29%3AArray%28Crystal%3A%3AVar%29-instance-method" class="tooltip">
       <span>block_args_at(node : Crystal::Block, index : Int) : Array(Crystal::Var)</span>
     block_args_at</a>, 
     
   
-    <a href="../../Ameba/AST/Util.html#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29-instance-method" class="tooltip">
-      <span>control_exp_code(node : Crystal::ControlExpression, code_lines)</span>
+    <a href="../../Ameba/AST/Util.html#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="tooltip">
+      <span>control_exp_code(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</span>
     control_exp_code</a>, 
+    
+  
+    <a href="../../Ameba/AST/Util.html#control_exp_end_location%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ACrystal%3A%3ALocation%7CNil-instance-method" class="tooltip">
+      <span>control_exp_end_location(node : Crystal::ControlExpression, code_lines) : Crystal::Location | Nil</span>
+    control_exp_end_location</a>, 
+    
+  
+    <a href="../../Ameba/AST/Util.html#control_exp_parenthesized%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>control_exp_parenthesized?(node : Crystal::ControlExpression, code_lines) : Bool</span>
+    control_exp_parenthesized?</a>, 
+    
+  
+    <a href="../../Ameba/AST/Util.html#control_exp_replaceable%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>control_exp_replaceable?(node : Crystal::ControlExpression, code_lines) : Bool</span>
+    control_exp_replaceable?</a>, 
+    
+  
+    <a href="../../Ameba/AST/Util.html#control_exp_replacement%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="tooltip">
+      <span>control_exp_replacement(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</span>
+    control_exp_replacement</a>, 
     
   
     <a href="../../Ameba/AST/Util.html#dynamic_literal%3F%28node%29%3ABool-instance-method" class="tooltip">
@@ -1671,7 +1716,7 @@ of the field macros are visited, skipping only the field declarations.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/ast/visitors/scope_visitor.cr#L37" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/ast/visitors/scope_visitor.cr#L37" target="_blank">View source</a>]
         
       </div>
     </div>

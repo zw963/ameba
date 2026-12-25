@@ -159,6 +159,16 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeMatcher" data-name="ameba::ast::macrocodematcher">
+      <a href="../Ameba/AST/MacroCodeMatcher.html">MacroCodeMatcher</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/MacroReferenceFinder" data-name="ameba::ast::macroreferencefinder">
       <a href="../Ameba/AST/MacroReferenceFinder.html">MacroReferenceFinder</a>
       
@@ -363,6 +373,11 @@
       <a href="../Ameba/Issue.html">Issue</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Issue/Outcome" data-name="ameba::issue::outcome">
+      <a href="../Ameba/Issue/Outcome.html">Outcome</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Issue/Status" data-name="ameba::issue::status">
       <a href="../Ameba/Issue/Status.html">Status</a>
@@ -581,6 +596,11 @@
   
   <li class=" " data-id="ameba/Ameba/Rule/Lint/HashDuplicatedKey" data-name="ameba::rule::lint::hashduplicatedkey">
       <a href="../Ameba/Rule/Lint/HashDuplicatedKey.html">HashDuplicatedKey</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Rule/Lint/InvalidParameterName" data-name="ameba::rule::lint::invalidparametername">
+      <a href="../Ameba/Rule/Lint/InvalidParameterName.html">InvalidParameterName</a>
       
     </li>
   
@@ -994,6 +1014,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/Rule/Style/MethodCallAfterMultilineBlock" data-name="ameba::rule::style::methodcallaftermultilineblock">
+      <a href="../Ameba/Rule/Style/MethodCallAfterMultilineBlock.html">MethodCallAfterMultilineBlock</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/Rule/Style/MultilineCurlyBlock" data-name="ameba::rule::style::multilinecurlyblock">
       <a href="../Ameba/Rule/Style/MultilineCurlyBlock.html">MultilineCurlyBlock</a>
       
@@ -1104,18 +1129,8 @@
       
     </li>
   
-  <li class="parent " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
+  <li class=" " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
       <a href="../Ameba/Runner.html">Runner</a>
-      
-        <ul>
-  
-  <li class=" " data-id="ameba/Ameba/Runner/InfiniteCorrectionLoopError" data-name="ameba::runner::infinitecorrectionlooperror">
-      <a href="../Ameba/Runner/InfiniteCorrectionLoopError.html">InfiniteCorrectionLoopError</a>
-      
-    </li>
-  
-</ul>
-
       
     </li>
   
@@ -1133,6 +1148,11 @@
       <a href="../Ameba/Source.html">Source</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Source/Correction" data-name="ameba::source::correction">
+      <a href="../Ameba/Source/Correction.html">Correction</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Source/Corrector" data-name="ameba::source::corrector">
       <a href="../Ameba/Source/Corrector.html">Corrector</a>
@@ -1282,7 +1302,7 @@
   </h2>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L5" target="_blank">
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L5" target="_blank">
         ameba/reportable.cr
       </a>
     
@@ -1311,16 +1331,9 @@
   <ul class="list-summary">
     
       <li class="entry-summary">
-        <a href="#add_issue%28rule%2Clocation%3ACrystal%3A%3ALocation%7CNil%2Cend_location%3ACrystal%3A%3ALocation%7CNil%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%29%3AIssue-instance-method" class="signature"><strong>#add_issue</strong>(rule, location : Crystal::Location | Nil, end_location : Crystal::Location | Nil, message : String, status : Issue::Status | Nil = <span class="n">nil</span>, block : Source::Corrector ->  | Nil = <span class="n">nil</span>) : Issue</a>
+        <a href="#add_crash_issue%28rule%2Cmessage%3AString%29%3ANil-instance-method" class="signature"><strong>#add_crash_issue</strong>(rule, message : String) : Nil</a>
         
-          <div class="summary"><p>Adds a new issue to the list of issues.</p></div>
-        
-      </li>
-    
-      <li class="entry-summary">
-        <a href="#add_issue%28rule%2Clocation%3ACrystal%3A%3ALocation%7CNil%2Cend_location%3ACrystal%3A%3ALocation%7CNil%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2C%26block%3ASource%3A%3ACorrector-%3E%29%3AIssue-instance-method" class="signature"><strong>#add_issue</strong>(rule, location : Crystal::Location | Nil, end_location : Crystal::Location | Nil, message : String, status : Issue::Status | Nil = <span class="n">nil</span>, &block : Source::Corrector -> ) : Issue</a>
-        
-          <div class="summary"><p>Adds a new issue to the list of issues.</p></div>
+          <div class="summary"><p>Adds an issue reporting a failure which isn't about the code itself.</p></div>
         
       </li>
     
@@ -1339,16 +1352,30 @@
       </li>
     
       <li class="entry-summary">
-        <a href="#add_issue%28rule%2Clocation%3ATuple%28Int32%2CInt32%29%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%29%3AIssue-instance-method" class="signature"><strong>#add_issue</strong>(rule, location : Tuple(Int32, Int32), message : String, status : Issue::Status | Nil = <span class="n">nil</span>, block : Source::Corrector ->  | Nil = <span class="n">nil</span>) : Issue</a>
+        <a href="#add_issue%28rule%2Clocation%3ATuple%28Int32%2CInt32%29%2Cend_location%3ATuple%28Int32%2CInt32%29%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%29%3AIssue-instance-method" class="signature"><strong>#add_issue</strong>(rule, location : Tuple(Int32, Int32), end_location : Tuple(Int32, Int32), message : String, status : Issue::Status | Nil = <span class="n">nil</span>, block : Source::Corrector ->  | Nil = <span class="n">nil</span>) : Issue</a>
         
-          <div class="summary"><p>Adds a new issue for <em>location</em> defined by line and column numbers.</p></div>
+          <div class="summary"><p>Adds a new issue for <em>location</em> and <em>end_location</em> defined by line and column numbers.</p></div>
         
       </li>
     
       <li class="entry-summary">
-        <a href="#add_issue%28rule%2Clocation%3ATuple%28Int32%2CInt32%29%2Cend_location%3ATuple%28Int32%2CInt32%29%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%29%3AIssue-instance-method" class="signature"><strong>#add_issue</strong>(rule, location : Tuple(Int32, Int32), end_location : Tuple(Int32, Int32), message : String, status : Issue::Status | Nil = <span class="n">nil</span>, block : Source::Corrector ->  | Nil = <span class="n">nil</span>) : Issue</a>
+        <a href="#add_issue%28rule%2Clocation%3ACrystal%3A%3ALocation%7CNil%2Cend_location%3ACrystal%3A%3ALocation%7CNil%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%2C%2A%2Coutcome%3AIssue%3A%3AOutcome%3D%3Apending%29%3AIssue-instance-method" class="signature"><strong>#add_issue</strong>(rule, location : Crystal::Location | Nil, end_location : Crystal::Location | Nil, message : String, status : Issue::Status | Nil = <span class="n">nil</span>, block : Source::Corrector ->  | Nil = <span class="n">nil</span>, *, outcome : Issue::Outcome = <span class="n">:pending</span>) : Issue</a>
         
-          <div class="summary"><p>Adds a new issue for <em>location</em> and <em>end_location</em> defined by line and column numbers.</p></div>
+          <div class="summary"><p>Adds a new issue to the list of issues.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#add_issue%28rule%2Clocation%3ACrystal%3A%3ALocation%7CNil%2Cend_location%3ACrystal%3A%3ALocation%7CNil%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2C%26block%3ASource%3A%3ACorrector-%3E%29%3AIssue-instance-method" class="signature"><strong>#add_issue</strong>(rule, location : Crystal::Location | Nil, end_location : Crystal::Location | Nil, message : String, status : Issue::Status | Nil = <span class="n">nil</span>, &block : Source::Corrector -> ) : Issue</a>
+        
+          <div class="summary"><p>Adds a new issue to the list of issues.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#add_issue%28rule%2Clocation%3ATuple%28Int32%2CInt32%29%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%2C%2A%2Coutcome%3AIssue%3A%3AOutcome%3D%3Apending%29%3AIssue-instance-method" class="signature"><strong>#add_issue</strong>(rule, location : Tuple(Int32, Int32), message : String, status : Issue::Status | Nil = <span class="n">nil</span>, block : Source::Corrector ->  | Nil = <span class="n">nil</span>, *, outcome : Issue::Outcome = <span class="n">:pending</span>) : Issue</a>
+        
+          <div class="summary"><p>Adds a new issue for <em>location</em> defined by line and column numbers.</p></div>
         
       </li>
     
@@ -1395,9 +1422,16 @@
       </li>
     
       <li class="entry-summary">
+        <a href="#unresolved_issues-instance-method" class="signature"><strong>#unresolved_issues</strong></a>
+        
+          <div class="summary"><p>Returns the issues which still need attention.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
         <a href="#valid%3F-instance-method" class="signature"><strong>#valid?</strong></a>
         
-          <div class="summary"><p>Returns <code>true</code> if the list of not disabled issues is empty, <code>false</code> otherwise.</p></div>
+          <div class="summary"><p>Returns <code>true</code> if no issue needs attention anymore, <code>false</code> otherwise.</p></div>
         
       </li>
     
@@ -1427,14 +1461,39 @@
     assigned_var</a>, 
     
   
+    <a href="../Ameba/AST/Util.html#balanced_parentheses%3F%28node%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>balanced_parentheses?(node, code_lines) : Bool</span>
+    balanced_parentheses?</a>, 
+    
+  
     <a href="../Ameba/AST/Util.html#block_args_at%28node%3ACrystal%3A%3ABlock%2Cindex%3AInt%29%3AArray%28Crystal%3A%3AVar%29-instance-method" class="tooltip">
       <span>block_args_at(node : Crystal::Block, index : Int) : Array(Crystal::Var)</span>
     block_args_at</a>, 
     
   
-    <a href="../Ameba/AST/Util.html#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29-instance-method" class="tooltip">
-      <span>control_exp_code(node : Crystal::ControlExpression, code_lines)</span>
+    <a href="../Ameba/AST/Util.html#control_exp_code%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="tooltip">
+      <span>control_exp_code(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</span>
     control_exp_code</a>, 
+    
+  
+    <a href="../Ameba/AST/Util.html#control_exp_end_location%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ACrystal%3A%3ALocation%7CNil-instance-method" class="tooltip">
+      <span>control_exp_end_location(node : Crystal::ControlExpression, code_lines) : Crystal::Location | Nil</span>
+    control_exp_end_location</a>, 
+    
+  
+    <a href="../Ameba/AST/Util.html#control_exp_parenthesized%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>control_exp_parenthesized?(node : Crystal::ControlExpression, code_lines) : Bool</span>
+    control_exp_parenthesized?</a>, 
+    
+  
+    <a href="../Ameba/AST/Util.html#control_exp_replaceable%3F%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%29%3ABool-instance-method" class="tooltip">
+      <span>control_exp_replaceable?(node : Crystal::ControlExpression, code_lines) : Bool</span>
+    control_exp_replaceable?</a>, 
+    
+  
+    <a href="../Ameba/AST/Util.html#control_exp_replacement%28node%3ACrystal%3A%3AControlExpression%2Ccode_lines%2C%2A%2Coperand%3Dfalse%29-instance-method" class="tooltip">
+      <span>control_exp_replacement(node : Crystal::ControlExpression, code_lines, *, operand = <span class="n">false</span>)</span>
+    control_exp_replacement</a>, 
     
   
     <a href="../Ameba/AST/Util.html#dynamic_literal%3F%28node%29%3ABool-instance-method" class="tooltip">
@@ -1632,44 +1691,24 @@
     Instance Method Detail
   </h2>
   
-    <div class="entry-detail" id="add_issue(rule,location:Crystal::Location|Nil,end_location:Crystal::Location|Nil,message:String,status:Issue::Status|Nil=nil,block:Source::Corrector-&gt;|Nil=nil):Issue-instance-method">
+    <div class="entry-detail" id="add_crash_issue(rule,message:String):Nil-instance-method">
       <div class="signature">
         
-        def <strong>add_issue</strong>(rule, location : <a href="../Crystal/Location.html">Crystal::Location</a> | Nil, end_location : <a href="../Crystal/Location.html">Crystal::Location</a> | Nil, message : String, status : <a href="../Ameba/Issue/Status.html">Issue::Status</a> | Nil = <span class="n">nil</span>, block : <a href="../Ameba/Source/Corrector.html">Source::Corrector</a> ->  | Nil = <span class="n">nil</span>) : <a href="../Ameba/Issue.html">Issue</a>
+        def <strong>add_crash_issue</strong>(rule, message : String) : Nil
 
-        <a class="method-permalink" href="#add_issue%28rule%2Clocation%3ACrystal%3A%3ALocation%7CNil%2Cend_location%3ACrystal%3A%3ALocation%7CNil%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%29%3AIssue-instance-method">#</a>
+        <a class="method-permalink" href="#add_crash_issue%28rule%2Cmessage%3AString%29%3ANil-instance-method">#</a>
       </div>
       
         <div class="doc">
           
-          <p>Adds a new issue to the list of issues.</p>
+          <p>Adds an issue reporting a failure which isn't about the code itself. It
+can't be disabled, as nothing else would tell that something went wrong.</p>
         </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L12" target="_blank">View source</a>]
-        
-      </div>
-    </div>
-  
-    <div class="entry-detail" id="add_issue(rule,location:Crystal::Location|Nil,end_location:Crystal::Location|Nil,message:String,status:Issue::Status|Nil=nil,&amp;block:Source::Corrector-&gt;):Issue-instance-method">
-      <div class="signature">
-        
-        def <strong>add_issue</strong>(rule, location : <a href="../Crystal/Location.html">Crystal::Location</a> | Nil, end_location : <a href="../Crystal/Location.html">Crystal::Location</a> | Nil, message : String, status : <a href="../Ameba/Issue/Status.html">Issue::Status</a> | Nil = <span class="n">nil</span>, &block : <a href="../Ameba/Source/Corrector.html">Source::Corrector</a> -> ) : <a href="../Ameba/Issue.html">Issue</a>
-
-        <a class="method-permalink" href="#add_issue%28rule%2Clocation%3ACrystal%3A%3ALocation%7CNil%2Cend_location%3ACrystal%3A%3ALocation%7CNil%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2C%26block%3ASource%3A%3ACorrector-%3E%29%3AIssue-instance-method">#</a>
-      </div>
-      
-        <div class="doc">
-          
-          <p>Adds a new issue to the list of issues.</p>
-        </div>
-      
-      <br/>
-      <div>
-        
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L31" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L154" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1690,7 +1729,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L41" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L43" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1711,28 +1750,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L85" target="_blank">View source</a>]
-        
-      </div>
-    </div>
-  
-    <div class="entry-detail" id="add_issue(rule,location:Tuple(Int32,Int32),message:String,status:Issue::Status|Nil=nil,block:Source::Corrector-&gt;|Nil=nil):Issue-instance-method">
-      <div class="signature">
-        
-        def <strong>add_issue</strong>(rule, location : Tuple(Int32, Int32), message : String, status : <a href="../Ameba/Issue/Status.html">Issue::Status</a> | Nil = <span class="n">nil</span>, block : <a href="../Ameba/Source/Corrector.html">Source::Corrector</a> ->  | Nil = <span class="n">nil</span>) : <a href="../Ameba/Issue.html">Issue</a>
-
-        <a class="method-permalink" href="#add_issue%28rule%2Clocation%3ATuple%28Int32%2CInt32%29%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%29%3AIssue-instance-method">#</a>
-      </div>
-      
-        <div class="doc">
-          
-          <p>Adds a new issue for <em>location</em> defined by line and column numbers.</p>
-        </div>
-      
-      <br/>
-      <div>
-        
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L103" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L87" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1753,7 +1771,70 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L124" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L128" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="add_issue(rule,location:Crystal::Location|Nil,end_location:Crystal::Location|Nil,message:String,status:Issue::Status|Nil=nil,block:Source::Corrector-&gt;|Nil=nil,*,outcome:Issue::Outcome=:pending):Issue-instance-method">
+      <div class="signature">
+        
+        def <strong>add_issue</strong>(rule, location : <a href="../Crystal/Location.html">Crystal::Location</a> | Nil, end_location : <a href="../Crystal/Location.html">Crystal::Location</a> | Nil, message : String, status : <a href="../Ameba/Issue/Status.html">Issue::Status</a> | Nil = <span class="n">nil</span>, block : <a href="../Ameba/Source/Corrector.html">Source::Corrector</a> ->  | Nil = <span class="n">nil</span>, *, outcome : <a href="../Ameba/Issue/Outcome.html">Issue::Outcome</a> = <span class="n">:pending</span>) : <a href="../Ameba/Issue.html">Issue</a>
+
+        <a class="method-permalink" href="#add_issue%28rule%2Clocation%3ACrystal%3A%3ALocation%7CNil%2Cend_location%3ACrystal%3A%3ALocation%7CNil%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%2C%2A%2Coutcome%3AIssue%3A%3AOutcome%3D%3Apending%29%3AIssue-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Adds a new issue to the list of issues.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L12" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="add_issue(rule,location:Crystal::Location|Nil,end_location:Crystal::Location|Nil,message:String,status:Issue::Status|Nil=nil,&amp;block:Source::Corrector-&gt;):Issue-instance-method">
+      <div class="signature">
+        
+        def <strong>add_issue</strong>(rule, location : <a href="../Crystal/Location.html">Crystal::Location</a> | Nil, end_location : <a href="../Crystal/Location.html">Crystal::Location</a> | Nil, message : String, status : <a href="../Ameba/Issue/Status.html">Issue::Status</a> | Nil = <span class="n">nil</span>, &block : <a href="../Ameba/Source/Corrector.html">Source::Corrector</a> -> ) : <a href="../Ameba/Issue.html">Issue</a>
+
+        <a class="method-permalink" href="#add_issue%28rule%2Clocation%3ACrystal%3A%3ALocation%7CNil%2Cend_location%3ACrystal%3A%3ALocation%7CNil%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2C%26block%3ASource%3A%3ACorrector-%3E%29%3AIssue-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Adds a new issue to the list of issues.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L33" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="add_issue(rule,location:Tuple(Int32,Int32),message:String,status:Issue::Status|Nil=nil,block:Source::Corrector-&gt;|Nil=nil,*,outcome:Issue::Outcome=:pending):Issue-instance-method">
+      <div class="signature">
+        
+        def <strong>add_issue</strong>(rule, location : Tuple(Int32, Int32), message : String, status : <a href="../Ameba/Issue/Status.html">Issue::Status</a> | Nil = <span class="n">nil</span>, block : <a href="../Ameba/Source/Corrector.html">Source::Corrector</a> ->  | Nil = <span class="n">nil</span>, *, outcome : <a href="../Ameba/Issue/Outcome.html">Issue::Outcome</a> = <span class="n">:pending</span>) : <a href="../Ameba/Issue.html">Issue</a>
+
+        <a class="method-permalink" href="#add_issue%28rule%2Clocation%3ATuple%28Int32%2CInt32%29%2Cmessage%3AString%2Cstatus%3AIssue%3A%3AStatus%7CNil%3Dnil%2Cblock%3ASource%3A%3ACorrector-%3E%7CNil%3Dnil%2C%2A%2Coutcome%3AIssue%3A%3AOutcome%3D%3Apending%29%3AIssue-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Adds a new issue for <em>location</em> defined by line and column numbers.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L105" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1774,7 +1855,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L50" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L52" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1795,7 +1876,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L115" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L119" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1816,7 +1897,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L94" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L96" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1837,7 +1918,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L139" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L143" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1858,7 +1939,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L74" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L76" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1879,7 +1960,28 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L9" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L9" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="unresolved_issues-instance-method">
+      <div class="signature">
+        
+        def <strong>unresolved_issues</strong>
+
+        <a class="method-permalink" href="#unresolved_issues-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the issues which still need attention.</p>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L159" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -1894,13 +1996,13 @@
       
         <div class="doc">
           
-          <p>Returns <code>true</code> if the list of not disabled issues is empty, <code>false</code> otherwise.</p>
+          <p>Returns <code>true</code> if no issue needs attention anymore, <code>false</code> otherwise.</p>
         </div>
       
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/reportable.cr#L149" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/reportable.cr#L164" target="_blank">View source</a>]
         
       </div>
     </div>

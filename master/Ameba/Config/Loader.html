@@ -159,6 +159,16 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeMatcher" data-name="ameba::ast::macrocodematcher">
+      <a href="../../Ameba/AST/MacroCodeMatcher.html">MacroCodeMatcher</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/AST/MacroCodeScanner" data-name="ameba::ast::macrocodescanner">
+      <a href="../../Ameba/AST/MacroCodeScanner.html">MacroCodeScanner</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/AST/MacroReferenceFinder" data-name="ameba::ast::macroreferencefinder">
       <a href="../../Ameba/AST/MacroReferenceFinder.html">MacroReferenceFinder</a>
       
@@ -363,6 +373,11 @@
       <a href="../../Ameba/Issue.html">Issue</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Issue/Outcome" data-name="ameba::issue::outcome">
+      <a href="../../Ameba/Issue/Outcome.html">Outcome</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Issue/Status" data-name="ameba::issue::status">
       <a href="../../Ameba/Issue/Status.html">Status</a>
@@ -581,6 +596,11 @@
   
   <li class=" " data-id="ameba/Ameba/Rule/Lint/HashDuplicatedKey" data-name="ameba::rule::lint::hashduplicatedkey">
       <a href="../../Ameba/Rule/Lint/HashDuplicatedKey.html">HashDuplicatedKey</a>
+      
+    </li>
+  
+  <li class=" " data-id="ameba/Ameba/Rule/Lint/InvalidParameterName" data-name="ameba::rule::lint::invalidparametername">
+      <a href="../../Ameba/Rule/Lint/InvalidParameterName.html">InvalidParameterName</a>
       
     </li>
   
@@ -994,6 +1014,11 @@
       
     </li>
   
+  <li class=" " data-id="ameba/Ameba/Rule/Style/MethodCallAfterMultilineBlock" data-name="ameba::rule::style::methodcallaftermultilineblock">
+      <a href="../../Ameba/Rule/Style/MethodCallAfterMultilineBlock.html">MethodCallAfterMultilineBlock</a>
+      
+    </li>
+  
   <li class=" " data-id="ameba/Ameba/Rule/Style/MultilineCurlyBlock" data-name="ameba::rule::style::multilinecurlyblock">
       <a href="../../Ameba/Rule/Style/MultilineCurlyBlock.html">MultilineCurlyBlock</a>
       
@@ -1104,18 +1129,8 @@
       
     </li>
   
-  <li class="parent " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
+  <li class=" " data-id="ameba/Ameba/Runner" data-name="ameba::runner">
       <a href="../../Ameba/Runner.html">Runner</a>
-      
-        <ul>
-  
-  <li class=" " data-id="ameba/Ameba/Runner/InfiniteCorrectionLoopError" data-name="ameba::runner::infinitecorrectionlooperror">
-      <a href="../../Ameba/Runner/InfiniteCorrectionLoopError.html">InfiniteCorrectionLoopError</a>
-      
-    </li>
-  
-</ul>
-
       
     </li>
   
@@ -1133,6 +1148,11 @@
       <a href="../../Ameba/Source.html">Source</a>
       
         <ul>
+  
+  <li class=" " data-id="ameba/Ameba/Source/Correction" data-name="ameba::source::correction">
+      <a href="../../Ameba/Source/Correction.html">Correction</a>
+      
+    </li>
   
   <li class=" " data-id="ameba/Ameba/Source/Corrector" data-name="ameba::source::corrector">
       <a href="../../Ameba/Source/Corrector.html">Corrector</a>
@@ -1290,7 +1310,7 @@ then it will use the config as specified inside the first of the following files
   </h2>
   
     
-      <a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/config/loader.cr#L26" target="_blank">
+      <a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/config/loader.cr#L26" target="_blank">
         ameba/config/loader.cr
       </a>
     
@@ -1353,6 +1373,20 @@ then it will use the config as specified inside the first of the following files
   <ul class="list-summary">
     
       <li class="entry-summary">
+        <a href="#find_config_path%28path%3APath%7CString%29%3APath%7CNil-instance-method" class="signature"><strong>#find_config_path</strong>(path : Path | String) : Path | Nil</a>
+        
+          <div class="summary"><p>Returns the path of the config file that applies to <em>path</em>, which should point to a config file.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
+        <a href="#find_root_path%28path%3APath%7CString%29%3APath%7CNil-instance-method" class="signature"><strong>#find_root_path</strong>(path : Path | String) : Path | Nil</a>
+        
+          <div class="summary"><p>Returns the closest directory containing either a config file or a <code>shard.yml</code>, starting from <em>path</em> if it's a directory, or from its parent otherwise.</p></div>
+        
+      </li>
+    
+      <li class="entry-summary">
         <a href="#load%28path%3APath%7CString%7CNil%3Dnil%2Croot%3APath%7CNil%3Dnil%2Cskip_reading_config%3ABool%3Dfalse%29-instance-method" class="signature"><strong>#load</strong>(path : Path | String | Nil = <span class="n">nil</span>, root : Path | Nil = <span class="n">nil</span>, skip_reading_config : Bool = <span class="n">false</span>)</a>
         
           <div class="summary"><p>Loads YAML configuration file by <code>path</code>.</p></div>
@@ -1383,6 +1417,56 @@ then it will use the config as specified inside the first of the following files
     Instance Method Detail
   </h2>
   
+    <div class="entry-detail" id="find_config_path(path:Path|String):Path|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>find_config_path</strong>(path : Path | String) : Path | Nil
+
+        <a class="method-permalink" href="#find_config_path%28path%3APath%7CString%29%3APath%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the path of the config file that applies to <em>path</em>, which should
+point to a config file. Looks for a <code>.ameba.yml</code> file in the directories
+of <em>path</em>, from the closest one up to the root directory, then in the
+user’s global config locations (see <code><a href="../../Ameba/Config/Loader.html#DEFAULT_PATHS">DEFAULT_PATHS</a></code>).</p>
+<p>Returns <code>nil</code> if there's no such file.</p>
+<pre><code class="language-crystal"><span class="t">Ameba</span><span class="t">::</span><span class="t">Config</span>.find_config_path(<span class="s">&quot;/path/to/project/.ameba.yml&quot;</span>) <span class="c"># =&gt; Path[&quot;/path/to/.ameba.yml&quot;]</span></code></pre>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/config/loader.cr#L129" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
+    <div class="entry-detail" id="find_root_path(path:Path|String):Path|Nil-instance-method">
+      <div class="signature">
+        
+        def <strong>find_root_path</strong>(path : Path | String) : Path | Nil
+
+        <a class="method-permalink" href="#find_root_path%28path%3APath%7CString%29%3APath%7CNil-instance-method">#</a>
+      </div>
+      
+        <div class="doc">
+          
+          <p>Returns the closest directory containing either a config file or a <code>shard.yml</code>,
+starting from <em>path</em> if it's a directory, or from its parent otherwise.</p>
+<p>Returns <code>nil</code> if there's no such directory.</p>
+<pre><code class="language-crystal"><span class="t">Ameba</span><span class="t">::</span><span class="t">Config</span>.find_root_path(<span class="s">&quot;/path/to/project/src/foo.cr&quot;</span>) <span class="c"># =&gt; Path[&quot;/path/to/project&quot;]</span></code></pre>
+        </div>
+      
+      <br/>
+      <div>
+        
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/config/loader.cr#L102" target="_blank">View source</a>]
+        
+      </div>
+    </div>
+  
     <div class="entry-detail" id="load(path:Path|String|Nil=nil,root:Path|Nil=nil,skip_reading_config:Bool=false)-instance-method">
       <div class="signature">
         
@@ -1400,7 +1484,7 @@ then it will use the config as specified inside the first of the following files
       <br/>
       <div>
         
-          [<a href="https://github.com/zw963/ameba/blob/860744c/src/ameba/config/loader.cr#L63" target="_blank">View source</a>]
+          [<a href="https://github.com/zw963/ameba/blob/e6f6f12/src/ameba/config/loader.cr#L63" target="_blank">View source</a>]
         
       </div>
     </div>
